@@ -1,0 +1,19 @@
+[project]
+name = "mcp-expense-tracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "you@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=3.4.5",
+]
+
+[project.scripts]
+mcp-expense-tracker = "mcp_expense_tracker:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
